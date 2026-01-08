@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <img src="assets/fe1f9b66-9b44-4ab0-94b5-0d2bf5148224-removebg-preview 1.png" alt="Logo">
+                <h2>Wanderwise</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top" id="header-placeholder-change">
+                    <input type="text" placeholder="Search Destination">
+                    <i class="ri-search-fill" onclick="window.location.href='destinations.html'"></i>
+                </div>
+                <div class="header_part_2_bottom">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/Photo by Joey Nicotra.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Personal Information<i class="ri-arrow-right-long-line"></i></a></li>
+                        <li><a href="mybooking.html">My Booking<i class="ri-arrow-right-long-line"></i></a></li>
+                        <li><a href="password.html">Password Manager<i class="ri-arrow-right-long-line"></i></a></li>
+                        <li><a href="logout.html">Logout<i class="ri-arrow-right-long-line"></i></a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== PAYMENT SECTION 2 ===================== -->
+    <div class="payment_container">
+        <div class="payment_left">
+            <h2>Order Summary</h2>
+            <div>
+                <div class="payment_left_flex">
+                    <h3>Booking package</h3>
+                    <h3>1</h3>
+                </div>
+                <div class="payment_left_flex">
+                    <h3>Subtotal</h3>
+                    <h3>Rs.25000</h3>
+                </div>
+            </div>
+            <div>
+                <div class="payment_left_flex">
+                    <h3>Taxes</h3>
+                    <h3>Rs.00.0</h3>
+                </div>
+                <div class="payment_left_flex">
+                    <h3>Coupen Discount</h3>
+                    <h3>Rs.5000</h3>
+                </div>
+            </div>
+            <div class="payment_left_flex">
+                <h3>Total</h3>
+                <h3>Business Class</h3>
+                <h3>Rs.20000</h3>
+            </div>
+        </div>
+        <div class="payment_right">
+            <div class="payment_header">
+                <h2>Payment Selection</h2>
+                <i class="fa-solid fa-chevron-up" id="payment_toggle_icon"></i>
+            </div>
+            <div class="payment_options" id="payment_options_box">
+                <div class="payment_option">
+                    <p>Credit card</p>
+                </div>
+                <div class="payment_option">
+                    <p>Debit card</p>
+                </div>
+                <div class="payment_option">
+                    <p>Google pay</p>
+                </div>
+                <div class="payment_option">
+                    <p>UPI</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Credit Card Form -->
+    <div class="payment_credit_form" id="payment_credit_form">
+        <div class="payment_flex">
+            <div>
+                <h3>Enter Card Details</h3>
+                <input type="text" placeholder="" class="input_placeholder_change" data-input="Amjath Althaf">
+            </div>
+            <div>
+                <h3>Card Number</h3>
+                <input type="text" placeholder="" class="input_placeholder_change" data-input="41118589786887">
+            </div>
+        </div>
+        <div class="payment_flex">
+            <div>
+                <h3>Expiry Date</h3>
+                <input type="text" placeholder="" class="input_placeholder_change" data-input="05/09/2030">
+            </div>
+            <div>
+                <h3>CVV</h3>
+                <input type="text" placeholder="" class="input_placeholder_change" data-input="....">
+            </div>
+        </div>
+        <div class="payment_button">
+            <button id="payment_proceed_btn">Proceed</button>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div class="payment_success_box" id="payment_success_box">
+        <i class="fa-solid fa-check"></i><br>   
+        <h2>Payment done successfully</h2>
+        <p>Order has been placed</p>
+    </div>
+
+    <!-- ===================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_parts">
+                <img src="assets/fe1f9b66-9b44-4ab0-94b5-0d2bf5148224-removebg-preview 1.png" alt="Logo">
+                <h2>Wanderwise</h2>
+            </div>
+            <div class="footer_top_parts">
+                <h2>About Us</h2>
+                <h3>Who We Are</h3>
+                <h3>Our Mission</h3>
+                <h3>How It Works</h3>
+                <h3>Success</h3>
+                <h3>Vacations</h3>
+            </div>
+            <div class="footer_top_parts">
+                <h2>Quick Links</h2>
+                <h3>Browse</h3>
+                <h3>Packages</h3>
+                <h3>Categories</h3>
+                <h3>Support</h3>
+                <h3>Blog</h3>
+            </div>
+            <div class="footer_top_parts">
+                <h2>Explore</h2>
+                <h3>Adventure</h3>
+                <h3>Beach</h3>
+                <h3>City Tours</h3>
+                <h3>Family</h3>
+            </div>
+            <div class="footer_top_parts">
+                <h2>Contact & Social</h2>
+                <h3>123 saik Street, Chennai, TN</h3>
+                <h3>+91-7867980-688</h3>
+                <h3>Wan@wanderwisetravel.com</h3>
+            </div>
+            <div class="footer_top_parts">
+                <img src="assets/unsplash_2Zi8szsbMK0.png" alt="Footer Image">
+                <h3>Follow Us On :</h3>
+                <div>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-google-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h3>© 2025 wanderwisevacation. All rights reserved.</h3>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ==================== -->
+    <script>
+        // HEADER IMAGE POPUP
+        if (
+        document.getElementById("header-img") &&
+        document.getElementById("header-image-popup")
+        ) {
+        const header_image = document.getElementById("header-img");
+        const header_image_popup_container = document.getElementById("header-image-popup");
+        header_image.addEventListener("click", function () {
+            if (
+            header_image_popup_container.style.display === "none" ||
+            header_image_popup_container.style.display === ""
+            ) {
+            header_image_popup_container.style.display = "block";
+            const rect = header_image.getBoundingClientRect();
+            header_image_popup_container.style.top = rect.bottom + "px";
+            header_image_popup_container.style.left = rect.left + "px";
+            } else {
+            header_image_popup_container.style.display = "none";
+            }
+        });
+        }
+
+        // HEADER PLACEHOLDER
+        if (
+        document.querySelector("#header-placeholder-change") &&
+        document.querySelector("#header-placeholder-change input")
+        ) {
+        const header_container = document.querySelector("#header-placeholder-change");
+        const header_searchBox = document.querySelector("#header-placeholder-change input");
+        header_container.addEventListener("click", function () {
+            setTimeout(function () {
+            header_searchBox.placeholder = "Destination Lists";
+            }, 1000);
+        });
+        }
+
+        // HEART ICON CHANGE
+        if (document.querySelectorAll(".heart_icon_change").length > 0) {
+        document.querySelectorAll(".heart_icon_change").forEach(function (icon) {
+            icon.addEventListener("click", function () {
+            if (icon.classList.contains("ri-poker-hearts-line")) {
+                icon.classList.remove("ri-poker-hearts-line");
+                icon.classList.add("ri-poker-hearts-fill", "heart_icon_active");
+            } else {
+                icon.classList.remove("ri-poker-hearts-fill", "heart_icon_active");
+                icon.classList.add("ri-poker-hearts-line");
+            }
+            });
+        });
+        }
+
+        // =================== INPUTS CHANGE ================
+        if (document.querySelectorAll(".input_placeholder_change").length > 0) {
+        const inputs = document.querySelectorAll(".input_placeholder_change");
+        inputs.forEach(function (input) {
+            input.addEventListener("focus", function () {
+            const newPlaceholder = input.getAttribute("data-input");
+            setTimeout(function () {
+                input.setAttribute("placeholder", newPlaceholder);
+            }, 1000);
+            });
+        });
+        }
+
+        // ---------- Toggle Payment Selection Box ----------
+        let payment_toggle_icon = document.getElementById("payment_toggle_icon");
+        let payment_options_box = document.getElementById("payment_options_box");
+        let payment_isOpen = false;
+        payment_toggle_icon.addEventListener("click", () => {
+            payment_isOpen = !payment_isOpen;
+            if(payment_isOpen){
+                payment_options_box.style.display = "block";
+                payment_toggle_icon.style.transform = "rotate(180deg)";
+            }else{
+                payment_options_box.style.display = "none";
+                payment_toggle_icon.style.transform = "rotate(0deg)";
+            }
+        });
+        let payment_credit_form = document.getElementById("payment_credit_form");
+        let payment_success_box = document.getElementById("payment_success_box");
+        let payment_proceed_btn = document.getElementById("payment_proceed_btn");
+        let payment_option_credit = document.querySelector(".payment_option:nth-child(1) p");
+        let payment_option_debit = document.querySelector(".payment_option:nth-child(2) p");
+        let payment_option_gpay = document.querySelector(".payment_option:nth-child(3) p");
+        let payment_option_upi = document.querySelector(".payment_option:nth-child(4) p");
+        payment_option_credit.addEventListener("click", () => {
+            payment_credit_form.style.display = "block";
+            payment_success_box.style.display = "none";
+            payment_options_box.style.display = "none";
+            payment_toggle_icon.style.transform = "rotate(0deg)";
+        });
+        payment_proceed_btn.addEventListener("click", () => {
+            payment_credit_form.style.display = "none";
+            payment_success_box.style.display = "block";
+            setTimeout(() => {
+                window.location.href = "index.html"; 
+            }, 2000);
+        });
+
+    </script>
+</body>
+</html>

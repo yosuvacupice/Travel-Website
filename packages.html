@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <img src="assets/fe1f9b66-9b44-4ab0-94b5-0d2bf5148224-removebg-preview 1.png" alt="Logo">
+                <h2>Wanderwise</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top" id="header-placeholder-change">
+                    <input type="text" placeholder="Search Destination">
+                    <i class="ri-search-fill" onclick="window.location.href='destinations.html'"></i>
+                </div>
+                <div class="header_part_2_bottom">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="packages.html" class="header_link_active"><span>Packages</span></a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/Photo by Joey Nicotra.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Personal Information<i class="ri-arrow-right-long-line"></i></a></li>
+                        <li><a href="mybooking.html">My Booking<i class="ri-arrow-right-long-line"></i></a></li>
+                        <li><a href="password.html">Password Manager<i class="ri-arrow-right-long-line"></i></a></li>
+                        <li><a href="logout.html">Logout<i class="ri-arrow-right-long-line"></i></a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== PACKAGES SECTION 1 ==================== -->
+    <section class="destinations_section_1" id="packages-section-1">
+        <div>
+            <h2>Book Your Slot</h2>
+            <h3>Advance Packages</h3>
+        </div>
+    </section>
+
+    <!-- ===================== PACKAGES SECTION 2 ==================== -->
+    <section class="packages_section_2">
+        <div class="packages_section_2_container">
+            <div class="packages_section_2_blog">
+                <img src="assets/ChatGPT Image Aug 1, 2025, 10_44_57 AM 37.png" alt="Adventure package">
+                <i class="ri-poker-hearts-line heart_icon_change"></i>
+                <div class="packages_section_2_blog_container">
+                    <div>
+                        <h2>Adventure package</h2>
+                        <h3>6 Days / 5 Nights</h3>
+                        <h3>$1200</h3>
+                        <button onclick="window.location.href='payment.html'">Book now</button>
+                    </div>
+                    <div>
+                        <p>Thrill Seekers & Nature Explorers</p>
+                        <p>
+                            Dive into the wild with our curated adventure packages that combine adrenaline-pumping activities with breathtaking landscapes. Whether you're trekking through rugged mountains, rafting 
+                            down rapid rivers, or zip-lining over tropical forests, each journey is designed for unforgettable excitement and raw connection with nature.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="packages_section_2_blog">
+                <img src="assets/ChatGPT Image Aug 1, 2025, 10_44_57 AM 38.png" alt="Honeymoon package">
+                <i class="ri-poker-hearts-line heart_icon_change"></i>
+                <div class="packages_section_2_blog_container">
+                    <div>
+                        <h2>Honeymoon package</h2>
+                        <h3>6 Days / 5 Nights</h3>
+                        <h3>$1200</h3>
+                        <button onclick="window.location.href='payment.html'">Book now</button>
+                    </div>
+                    <div>
+                        <p>Romantic Escapes  Just the Two of You</p>
+                        <p>
+                            Celebrate your love with dreamy destinations and intimate experiences. Our honeymoon packages are handpicked 
+                            to deliver privacy, luxury, and unforgettable memories — from candlelit dinners on the beach to relaxing spa retreats and scenic adventures.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="packages_section_2_blog">
+                <img src="assets/ChatGPT Image Aug 1, 2025, 10_44_57 AM 39.png" alt="Family package">
+                <i class="ri-poker-hearts-line heart_icon_change"></i>
+                <div class="packages_section_2_blog_container">
+                    <div>
+                        <h2>Family package</h2>
+                        <h3>6 Days / 5 Nights</h3>
+                        <h3>$1200</h3>
+                        <button onclick="window.location.href='payment.html'">Book now</button>
+                    </div>
+                    <div>
+                        <p>Unforgettable Moments for the Whole Family</p>
+                        <p>
+                            Create lifelong memories with our family-friendly travel packages, thoughtfully designed to entertain all age groups. Whether it's theme 
+                            park thrills, beachside bonding, or cultural adventures, each itinerary is packed with fun, comfort, and convenience for parents and kids alike.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="packages_section_2_blog">
+                <img src="assets/ChatGPT Image Aug 1, 2025, 10_44_57 AM 40.png" alt="Solo package">
+                <i class="ri-poker-hearts-line heart_icon_change"></i>
+                <div class="packages_section_2_blog_container">
+                    <div>
+                        <h2>Solo package</h2>
+                        <h3>6 Days / 5 Nights</h3>
+                        <h3>$1200</h3>
+                        <button onclick="window.location.href='payment.html'">Book now</button>
+                    </div>
+                    <div>
+                        <p>Freedom to Explore, Your Way</p>
+                        <p>
+                            Discover the world on your own terms with our specially curated solo travel packages. Whether you're seeking peace in nature, adventure off the beaten path, or 
+                            cultural immersion, these trips offer safety, flexibility, and unforgettable self-discovery — all without compromising comfort or connection.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_parts">
+                <img src="assets/fe1f9b66-9b44-4ab0-94b5-0d2bf5148224-removebg-preview 1.png" alt="Logo">
+                <h2>Wanderwise</h2>
+            </div>
+            <div class="footer_top_parts">
+                <h2>About Us</h2>
+                <h3>Who We Are</h3>
+                <h3>Our Mission</h3>
+                <h3>How It Works</h3>
+                <h3>Success</h3>
+                <h3>Vacations</h3>
+            </div>
+            <div class="footer_top_parts">
+                <h2>Quick Links</h2>
+                <h3>Browse</h3>
+                <h3>Packages</h3>
+                <h3>Categories</h3>
+                <h3>Support</h3>
+                <h3>Blog</h3>
+            </div>
+            <div class="footer_top_parts">
+                <h2>Explore</h2>
+                <h3>Adventure</h3>
+                <h3>Beach</h3>
+                <h3>City Tours</h3>
+                <h3>Family</h3>
+            </div>
+            <div class="footer_top_parts">
+                <h2>Contact & Social</h2>
+                <h3>123 saik Street, Chennai, TN</h3>
+                <h3>+91-7867980-688</h3>
+                <h3>Wan@wanderwisetravel.com</h3>
+            </div>
+            <div class="footer_top_parts">
+                <img src="assets/unsplash_2Zi8szsbMK0.png" alt="Footer Image">
+                <h3>Follow Us On :</h3>
+                <div>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-google-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h3>© 2025 wanderwisevacation. All rights reserved.</h3>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
